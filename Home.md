@@ -24,6 +24,6 @@ If you are running a markdown linter in your `pre-commit` exclude the speckit ar
 Let it document itself, add the requirements for documentation to the constitution with clear guidelines. 
 This may also serve well as a quasi integrated memory for agents. 
 
-Always thoroughly review the created artifacts `spec.md`, ... before moving on tho the next stage
+Always thoroughly review the created artifacts (1) `spec.md`, (2) `plan.md`, `research.md`, (3) ... before moving on tho the next stage
 
 At the end of a session, let the LLM reflect in a retrospective, and incorporate the findings in your constitution if applicable.
