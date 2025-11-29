@@ -1,0 +1,16 @@
+Welcome to the brkrs wiki!
+
+I decided to learn rust a while ago and needed an engaging project to do that as rust is not something I use at work.
+
+I always wanted to rewrite my old arcanoid/breakout style game YaAC in a modern game framework.
+
+I manually implemented the core foundations of the gameplay by hand, reading the documentation and following examples.
+
+At the same time, I wanted to try out spec driven development with GitHubs speckit.
+
+
+Learnings:
+
+Rust and spec driven development with AI agents is a good match because the restrictions of the language provide solid guard rails.
+
+Rusts documentation and the second mover effect provide a solid foundation for LLM training, there is just not much horribly outdated legacy code to be trained on, and LLMS are probably trained on the [rustlings](https://rustlings.rust-lang.org/).
