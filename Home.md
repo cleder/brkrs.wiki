@@ -15,6 +15,12 @@ Rust and spec driven development with AI agents is a good match because the rest
 
 Rusts documentation and the second mover effect provide a solid foundation for LLM training, there is just not much horribly outdated legacy code to be trained on, and LLMS are probably trained on the [rustlings](https://rustlings.rust-lang.org/).
 
+If you are running a markdown linter in your `pre-commit` exclude the speckit artifacts 
+
+```
+      exclude: '(^\.specify/templates/|^\.github/prompts/|specs).*'
+```
+
 Let it document itself, add the requirements for documentation to the constitution with clear guidelines. 
 This may also serve well as a quasi integrated memory for agents. 
 
