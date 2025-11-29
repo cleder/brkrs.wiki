@@ -17,3 +17,5 @@ Rusts documentation and the second mover effect provide a solid foundation for L
 
 Let it document itself, add the requirements for documentation to the constitution with clear guidelines. 
 This may also serve well as a quasi integrated memory for agents. 
+
+At the end of a session, let the LLM reflect in a retrospective, and incorporate the findings in your constitution if applicable.
