@@ -40,3 +40,6 @@ check the retrospective.md if all follow up items are addressed
 ```
 create github issues for the Future work items 
 ```
+
+You need some time to learn how to use speckit efficiently, it took me about a week to use it properly
+
