@@ -27,3 +27,16 @@ This may also serve well as a quasi integrated memory for agents.
 **Always** thoroughly **review** the created artifacts (1) `spec.md`, (2) `plan.md`, `research.md`, (3) `tasks.md` ... before moving on tho the next stage. The videos make this look as you could YOLO this, but this could not be further from the truth.
 
 At the end of a session, let the LLM reflect in a retrospective, and incorporate the findings in your constitution if applicable.
+Prompts:
+
+```
+create a retrospective for this session and check if the developer guide should be amended
+```
+
+```
+check the retrospective.md if all follow up items are addressed
+```
+
+```
+create github issues for the Future work items 
+```
