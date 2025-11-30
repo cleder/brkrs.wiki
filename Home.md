@@ -4,7 +4,7 @@
 
 I decided to learn rust a while ago and needed an engaging project to do that as rust is not something I use at work.
 
-I always wanted to rewrite my old arcanoid/breakout :brick: style game [YaAC](https://github.com/cleder/yaac) :penguin: in a modern game framework.
+I always wanted to rewrite my old arcanoid/breakout :bricks: style game [YaAC](https://github.com/cleder/yaac) :penguin: in a modern game framework.
 
 I manually implemented the core foundations of the gameplay by hand, reading the documentation and following examples.
 
