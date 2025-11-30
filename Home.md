@@ -57,3 +57,4 @@ Use a fairly complex problem to learn the usage, simple TODO apps just won't cut
 - add prompt how to incorporate the need for documentation in the constitution.
 - add instructions to refactor the code that is likely to be touched in the implementation phase in a separate user story at the beginning of the implementation.
 - add the need for a retrospective after the implementation phase to the constitution.
+-  ? https://github.com/bitovi/ai-enablement-prompts/blob/main/understanding-code/instruction-generation/README.md
