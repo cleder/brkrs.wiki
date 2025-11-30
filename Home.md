@@ -1,4 +1,4 @@
-Welcome to the brkrs wiki!
+# Developing with SpecKit, what I learned
 
 I decided to learn rust a while ago and needed an engaging project to do that as rust is not something I use at work.
 
@@ -9,7 +9,7 @@ I manually implemented the core foundations of the gameplay by hand, reading the
 At the same time, I wanted to try out spec driven development with GitHubs speckit.
 
 
-Learnings:
+## Learnings:
 
 Rust and spec driven development with AI agents is a good match because the restrictions of the language provide solid guard rails.
 
