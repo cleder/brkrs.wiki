@@ -8,6 +8,13 @@ I manually implemented the core foundations of the gameplay by hand, reading the
 
 At the same time, I wanted to try out spec driven development with GitHubs speckit.
 
+## Searches:
+
+Any websites or video recommendations would be probably outdated 🪦⏳🕰️ when you read this, instead search :duck: for:
+
+- [Use SpecKit in an existing codebase](https://duckduckgo.com/?q=use+speckit+in+an+existing+codebase)
+- [SpecKit Quick Start](https://duckduckgo.com/?q=SpecKit+Quick+Start)
+- [SpecKit Tutorial](https://duckduckgo.com/?q=SpecKit+Tutorial)
 
 ## Learnings:
 
