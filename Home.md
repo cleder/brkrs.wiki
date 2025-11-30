@@ -44,7 +44,7 @@ create github issues for the Future work items
 You need some time to learn how to use `speckit` efficiently, it took me about a week to use it properly.
 Use a fairly complex problem to learn the usage, simple TODO apps just won't cut it.
 
-TODO:
+## TODO:
 - add prompt how to incorporate the need for documentation in the constitution.
 - add instructions to refactor the code that is likely to be touched in the implementation phase in a separate user story at the beginning of the implementation.
 - add the need for a retrospective after the implementation phase to the constitution.
