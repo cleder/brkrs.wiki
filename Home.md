@@ -41,5 +41,6 @@ check the retrospective.md if all follow up items are addressed
 create github issues for the Future work items 
 ```
 
-You need some time to learn how to use speckit efficiently, it took me about a week to use it properly
+You need some time to learn how to use `speckit` efficiently, it took me about a week to use it properly.
+Use a fairly complex problem to learn the usage, simple TODO apps just won't cut it.
 
