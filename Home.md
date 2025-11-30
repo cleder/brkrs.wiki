@@ -10,7 +10,7 @@ At the same time, I wanted to try out spec driven development with GitHubs speck
 
 ## Searches:
 
-Any websites or video recommendations would be probably outdated 🪦⏳🕰️ when you read this, instead search :duck: for:
+Any websites or video recommendations would be probably outdated :sauropod: 🪦⏳🕰️ when you read this, instead search :duck: for:
 
 - [Use SpecKit in an existing codebase](https://duckduckgo.com/?q=use+speckit+in+an+existing+codebase)
 - [SpecKit Quick Start](https://duckduckgo.com/?q=SpecKit+Quick+Start)
