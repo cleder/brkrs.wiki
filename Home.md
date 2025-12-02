@@ -19,6 +19,10 @@ Any websites or video recommendations would be probably outdated :sauropod: 🪦
 - [SpecKit Quick Start](https://duckduckgo.com/?q=SpecKit+Quick+Start)
 - [SpecKit Tutorial](https://duckduckgo.com/?q=SpecKit+Tutorial)
 
+### Links
+
+- [How to write a great agents.md](https://github.blog/ai-and-ml/github-copilot/how-to-write-a-great-agents-md-lessons-from-over-2500-repositories/)
+
 ## Learnings:
 
 Rust and spec driven development with AI agents is a good match because the restrictions of the language provide solid guard rails.
