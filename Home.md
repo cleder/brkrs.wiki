@@ -7,6 +7,7 @@ I decided to learn rust a while ago and needed an engaging project to do that as
 I always wanted to rewrite my old arcanoid/breakout :bricks: style game [YaAC](https://github.com/cleder/yaac) :penguin: in a modern game framework.
 
 I started by manually implemented the core foundations of the gameplay by hand, reading the documentation and following examples.
+After I implemented the basic proof of concept - the basic mechanics of the gameplay -, it became clear that it would take a long time and a steep learning curve 
 
 At the same time, I wanted to try out spec driven development with GitHubs :octocat: speckit.
 
