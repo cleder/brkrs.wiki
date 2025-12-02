@@ -9,7 +9,7 @@ I always wanted to rewrite my old arcanoid/breakout :bricks: style game [YaAC](h
 I started by manually implemented the core foundations of the gameplay by hand, reading the documentation and following examples.
 After I implemented the basic proof of concept - the basic mechanics of the gameplay -, it became clear that it would take a long time and a steep learning curve 
 
-At the same time, I wanted to try out spec driven development with GitHubs :octocat: speckit.
+At the same time, I wanted to try out spec driven development with [GitHub :octocat: speckit](https://github.com/github/spec-kit).
 
 ## Searches:
 
