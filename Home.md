@@ -42,7 +42,7 @@ This may also serve well as a quasi integrated memory for agents.
 
 **Always** thoroughly **review** the created artifacts (1) `spec.md`, (2) `plan.md`, `research.md`, (3) `tasks.md` ... before moving on tho the next stage. The videos make this look as you could YOLO this, but this could not be further from the truth.
 
-Do NOT let it introduce feature creep, when it asks you: "Do you also like me to implement 'some feature'?" answer with: "No stay on Mission, but this sounds like a good idea, create a follow-up issue to add to the roadmap."
+Do NOT let it introduce **feature creep**, when it asks you: "Do you also like me to implement 'some feature'?" answer with: "No stay on Mission, but this sounds like a good idea, create a follow-up issue to add to the roadmap."
 
 At the end of a session, let the LLM reflect in a retrospective, and incorporate the findings in your constitution if applicable.
 Prompts:
