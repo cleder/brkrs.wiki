@@ -1,2 +1,3 @@
 1. Like the current openAI [Garlic](https://youtu.be/3n_dWlNkcY8) approach, first teach general concepts in the early training phases and then add more detail step by step, remember the Microsoft paper [Textbooks Are All You Need](https://www.microsoft.com/en-us/research/publication/textbooks-are-all-you-need/)
 2. Reinforcement training guided by tests and (code review) agents evaluating the problem solving (show me your method) as like the [maths model](https://huggingface.co/deepseek-ai/DeepSeek-Math-V2) 
+3. Like [Clara](https://github.com/apple/ml-clara) but using an AST as the compression
