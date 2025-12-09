@@ -1,0 +1,2 @@
+1. Like the current openAI approach, first teach general concepts in the early training phases and then add more detail step by step
+2. Reinforcement training guided by tests and (code review) agents evaluating the problem solving (show me your method) as like the [maths model](https://huggingface.co/deepseek-ai/DeepSeek-Math-V2) 
