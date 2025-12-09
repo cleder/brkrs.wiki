@@ -1,0 +1,4 @@
+- [clickpy](https://clickpy.clickhouse.com/)
+- [PyPI +](https://pypiplus.com)
+- [pepy.tech](https://pepy.tech/)
+- [pip Trends](https://piptrends.com/)
