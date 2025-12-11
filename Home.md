@@ -71,3 +71,4 @@ Embrace the issue tracker, this is where you flesh out future work and the found
 -  ? https://github.com/bitovi/ai-enablement-prompts/blob/main/understanding-code/instruction-generation/README.md
 - update PR template with instructions to generate retrospective and amend documentation with the findings.
 - https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3
+- https://gist.github.com/Web-Dev-Codi/29b25c56a0f1e2535d93614eab67b4d1
