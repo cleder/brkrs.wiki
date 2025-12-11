@@ -68,6 +68,7 @@ Embrace the issue tracker, this is where you flesh out future work and the found
 - add prompt how to incorporate the need for documentation in the constitution.
 - add instructions to refactor the code that is likely to be touched in the implementation phase in a separate user story at the beginning of the implementation.
 - add the need for a retrospective after the implementation phase to the constitution.
+- add a detailed changelog, explaining the why and what of the changes.
 -  ? https://github.com/bitovi/ai-enablement-prompts/blob/main/understanding-code/instruction-generation/README.md
 - update PR template with instructions to generate retrospective and amend documentation with the findings.
 - https://engineering.atspotify.com/2025/12/feedback-loops-background-coding-agents-part-3
