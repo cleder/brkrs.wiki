@@ -31,6 +31,8 @@ Rust and spec driven development with AI agents is a good match because the rest
 
 Rusts documentation and the second mover effect provide a solid foundation for LLM training, there is just not much horribly outdated legacy code to be trained on, and LLMS are probably trained on the [rustlings](https://rustlings.rust-lang.org/).
 
+Choose the right model for Bevy, ask the model: "What is the latest version of Bevy?". If it answers "0.10", it is probably better to avoid it and look for a more up to date one, even with the constitution stating the latest pattern and antipatterns. "0.15" is Okay-ish at the time of writing 0.18 is a release candidate.
+
 If you are running a markdown linter in your `pre-commit` exclude the speckit artifacts 
 
 ```
